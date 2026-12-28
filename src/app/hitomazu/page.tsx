@@ -81,6 +81,11 @@ export default function Page() {
                   &nbsp;App Storeで見る
                 </a>
               </Button>
+              <Button asChild size="sm" variant="ghost">
+                <NextLink href="/hitomazu/en" hrefLang="en" lang="en">
+                  English
+                </NextLink>
+              </Button>
             </Box>
           </Stack>
           <Box
