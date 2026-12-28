@@ -3,12 +3,14 @@
 import { Center, Text, Link } from "@chakra-ui/react";
 import SectionCard from "./section-card";
 
-export default function Footer() {
+export default function Footer({ locale = "ja" }: { locale?: "ja" | "en" }) {
   return (
     <SectionCard>
       <Center>
         <Link href="/tokushoho" fontSize="xs" color="fg.muted">
-          特定商取引法に基づく表記
+          {locale === "en"
+            ? "Legal notice (Japan, in Japanese)"
+            : "特定商取引法に基づく表記"}
         </Link>
       </Center>
       <Center>

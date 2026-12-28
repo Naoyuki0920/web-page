@@ -6,6 +6,11 @@ export const metadata: Metadata = {
     "スマホの使いすぎに、ひと呼吸。ブロックしないスクリーンタイム アプリ「ひとまず」の紹介ページです。",
   alternates: {
     canonical: "/hitomazu",
+    languages: {
+      ja: "/hitomazu",
+      en: "/hitomazu/en",
+      "x-default": "/hitomazu/en",
+    },
   },
   openGraph: {
     title: "ひとまず | Naoyuki Masuda",
@@ -14,6 +19,7 @@ export const metadata: Metadata = {
     url: "https://www.naoyuki0920.com/hitomazu",
     siteName: "Naoyuki Masuda",
     locale: "ja_JP",
+    alternateLocale: "en_US",
     type: "website",
     images: [{ url: "/image/og-hitomazu.png", width: 1200, height: 630 }],
   },
