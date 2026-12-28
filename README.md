@@ -35,6 +35,8 @@ npm run format  # Prettier
 | ------------------- | ------------------------------- |
 | `/`                 | プロフィール、経歴、SNS         |
 | `/application`      | 制作したアプリの紹介            |
+| `/hitomazu`         | ひとまず 紹介ページ             |
+| `/hitomazu/en`      | ひとまず 紹介ページ（英語）     |
 | `/myplants/privacy` | うちの植物 プライバシーポリシー |
 
 デザインは [Takuya Matsuyama](https://www.craftz.dog/) 氏のサイトを参考にしています。

@@ -6,6 +6,7 @@ const routes: { path: string; priority: number }[] = [
   { path: "/", priority: 1 },
   { path: "/apps", priority: 0.9 },
   { path: "/hitomazu", priority: 0.8 },
+  { path: "/hitomazu/en", priority: 0.8 },
   { path: "/myplants", priority: 0.8 },
   { path: "/application", priority: 0.5 },
   { path: "/hitomazu/privacy", priority: 0.3 },
